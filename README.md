@@ -42,7 +42,7 @@ playful." Everything runs locally on the Pi with no cloud dependency.
 | Member          | Role                                                   |
 |-----------------|--------------------------------------------------------|
 | Marc S.     | Project lead. AI agent, voice pipeline, software       |
-| Giovanni G. | 3D design and printing. Speaker mount, Pi enclosure    |
+| Giovanni G. | 3D design and printing. Speaker mount, Pi enclosure gitHub Username: gio-g916   |
 | Obaid A. | Hardware. Jeep assembly, wiring, GPIO, power           |
 
 ## Key Features
